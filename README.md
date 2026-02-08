@@ -1,4 +1,4 @@
-# 🗑️ Waste Tracker
+# 🗑️ 3D Printer Waste Tracker
 
 A simple, free tool for 3D print farmers to track filament waste and failed prints.
 
